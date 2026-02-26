@@ -10,6 +10,9 @@ import ShoppingCartIcon from "@mui/icons-material/ShoppingCart";
 import HomeIcon from "@mui/icons-material/Home";
 
 const Navbar = () => {
+    const handleMahaStudyRedirect = () => {
+    window.location.href = "http://localhost:5175/MahaTestSeries/#/";
+  };
   return (
     <AppBar
       position="fixed"
@@ -38,7 +41,7 @@ const Navbar = () => {
             <Button
               startIcon={<HomeIcon />}
               sx={{
-                backgroundColor: "#0F6A55",
+                backgroundColor: "#1aadc1",
                 color: "#fff",
                 px: 2,
                 "&:hover": { backgroundColor: "#0c5746" },
@@ -48,7 +51,7 @@ const Navbar = () => {
               HOME
             </Button>
 
-            <Button
+            <Button  onClick={handleMahaStudyRedirect}
               sx={{
                 color: "#fff",
                 border: "1px solid rgba(255,255,255,0.3)",

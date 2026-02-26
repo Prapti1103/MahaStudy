@@ -2,6 +2,9 @@ import React from "react";
 import { Box, Typography, Button, Container } from "@mui/material";
 
 const Home = () => {
+     const handleMahaStudyRedirect = () => {
+    window.location.href = "http://localhost:5175/MahaTestSeries/#/";
+  };
   return (
     <Box
       sx={{
@@ -50,7 +53,7 @@ const Home = () => {
             EXPLORE COURSES
           </Button>
 
-          <Button
+          <Button onClick={handleMahaStudyRedirect}
             variant="outlined"
             sx={{
               px: 4,

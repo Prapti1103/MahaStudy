@@ -40,7 +40,7 @@ const Footer = () => {
           <Grid item xs={12} md={3}>
             <Typography
               variant="h6"
-              sx={{ color: "#FFD700", fontWeight: 600, mb: 2 ,pb:2}}
+              sx={{ color: "#FFD700", fontWeight: 600}}
             >
               Direct Access
             </Typography>
@@ -54,7 +54,7 @@ const Footer = () => {
           <Grid item xs={12} md={3}>
             <Typography
               variant="h6"
-              sx={{ color: "#FFD700", fontWeight: 600, mb: 2 }}
+              sx={{ color: "#FFD700", fontWeight: 600 }}
             >
               Policies
             </Typography>
@@ -70,7 +70,7 @@ const Footer = () => {
           <Grid item xs={12} md={3}>
             <Typography
               variant="h6"
-              sx={{ color: "#FFD700", fontWeight: 600, mb: 2 }}
+              sx={{ color: "#FFD700", fontWeight: 600}}
             >
               Help
             </Typography>
@@ -82,7 +82,7 @@ const Footer = () => {
           <Grid item xs={12} md={3}>
             <Typography
               variant="h6"
-              sx={{ color: "#FFD700", fontWeight: 600, mb: 2 }}
+              sx={{ color: "#FFD700", fontWeight: 600 }}
             >
               Contact
             </Typography>
@@ -107,8 +107,7 @@ const Footer = () => {
             display: "flex",
             justifyContent: "center",
             alignItems: "center",
-            gap: 2,
-            mt: 0,
+            gap: 2
           }}
         >
           <IconButton sx={{ color: "#fff" }}>
